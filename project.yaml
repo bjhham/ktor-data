@@ -4,6 +4,7 @@ modules:
   - examples/todo/ktor-data-todo-server
   - ktor-data
   - ktor-data-exposed-r2dbc
+  - ktor-data-files
   - ktor-data-rest-client
   - ktor-data-rest-server
   - ktor-data-serialization

@@ -1,0 +1,16 @@
+product:
+  type: kmp/lib
+  platforms: [ jvm ]
+dependencies:
+  - ../ktor-data
+  - ../ktor-data-serialization
+  - $libs.kotlinx.atomicfu
+  - $libs.kotlinx.io.core
+  - $libs.kotlinx.coroutines.core
+  - $kotlin.serialization.cbor
+test-dependencies:
+  - $libs.kotlinx.coroutines.test
+settings:
+  kotlin:
+    serialization:
+        enabled: true

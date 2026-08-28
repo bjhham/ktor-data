@@ -3,7 +3,7 @@ product:
   platforms: [ jvm, android, iosArm64, iosSimulatorArm64, iosX64 ]
 dependencies:
   - ../ktor-data
-  - $kotlin.serialization.core
+  - $kotlin.serialization.core: exported
 test-dependencies:
   - $kotlin.serialization.json
   - $libs.kotlinx.coroutines.test
